@@ -6,4 +6,4 @@
 - এখানে শুধু তৈরি ফাইল থাকে। কোড বা সই করার চাবি কখনো এখানে রাখা যাবে না।
 
 ## Credits
-Built-in voice: Piper, model `bn_BD-google-medium`, trained on OpenSLR 37 (CC BY-SA 4.0) and CMU Indic, see `VOICE-LICENSE.txt`. Screen font: Hind Siliguri, see `HindSiliguri-LICENSE.txt`. Audio codec: Opus, see `OPUS-LICENSE.txt`.
+Built-in voices: Piper, models `bn_BD-google-medium` (OpenSLR 37, CC BY-SA 4.0, and CMU Indic), `en_US-john-medium` and `en_US-ljspeech-medium` (public domain recordings), see `VOICE-LICENSE.txt`. Screen font: Hind Siliguri, see `HindSiliguri-LICENSE.txt`. Audio codec: Opus, see `OPUS-LICENSE.txt`.
